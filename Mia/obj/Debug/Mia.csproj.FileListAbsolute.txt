@@ -1,0 +1,9 @@
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\1.6\Assemblies\Mia.dll
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\1.6\Assemblies\Mia.pdb
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.csproj.AssemblyReference.cache
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.GeneratedMSBuildEditorConfig.editorconfig
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.AssemblyInfoInputs.cache
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.AssemblyInfo.cs
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.csproj.CoreCompileInputs.cache
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.dll
+D:\Steam\steamapps\common\RimWorld\Mods\Mia\Source\Mia\obj\Debug\Mia.pdb
